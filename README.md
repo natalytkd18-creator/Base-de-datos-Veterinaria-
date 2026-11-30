@@ -1,6 +1,6 @@
 
 
-!\[Diagrama de la base de datos](./veterinaria.drawio.png)
+![Diagrama de la base de datos](veterinaria.drawio.png)
 
 
 
