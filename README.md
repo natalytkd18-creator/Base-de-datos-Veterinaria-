@@ -1,2 +1,2 @@
-ruta/imagen.png](https://veterinaria\_er\_1.drawio.png)
+!\[Diagrama HU-01](Veterinaria/veterinaria\_er\_1.drawio.png)
 
