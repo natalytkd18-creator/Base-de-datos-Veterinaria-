@@ -1,6 +1,8 @@
+
+
 \## Diagrama entidad-relación
 
 
 
-!\[Diagrama](./Veterinaria/veterinaria\_er\_1.drawio.png)
+!\[Diagrama de la base de datos](./veterinaria.drawio.png)
 
