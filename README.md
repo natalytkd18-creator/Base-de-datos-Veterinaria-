@@ -1,2 +1,2 @@
-!\[Diagrama HU-01](Veterinaria/veterinaria\_er\_1.drawio.png)
+!\[Digrama](veterinaria\_er\_1.drawio.png)
 
